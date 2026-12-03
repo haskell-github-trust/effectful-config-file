@@ -7,12 +7,11 @@ default:
 
 # Build Haddock tarballs for Hackage
 docs:
-    stack haddock --haddock-for-hackage
+    nix develop -f shell.nix --command stack --system-ghc --no-install-ghc haddock --haddock-for-hackage
 
 [private]
 check-env:
     @test -n "${HACKAGE_KEY:-}" || { echo "HACKAGE_KEY is not set" >&2; exit 1; }
-    @pkg-config --exists libsecretspec || { echo "libsecretspec not found via pkg-config (see .envrc)" >&2; exit 1; }
 
 # Upload packages and docs as Hackage candidates
 candidate *pkgs=packages: check-env docs
