@@ -36,6 +36,7 @@ Effectful.Config.Secrets.Secrets
 Effectful.Config.Secrets.SecretsError
 Effectful.Config.Secrets.getSecret
 Effectful.Config.Secrets.runSecretsError
+Effectful.Config.Watch.watchConfig
 Effectful.Config.getConfig
 Effectful.Config.getConfigValue
 Effectful.Config.readConfig

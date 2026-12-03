@@ -34,6 +34,8 @@ import Toml.Schema.FromValue (FromValue)
 -- on change, calling the callback with the old and new values. Changes are
 -- debounced; a file that fails to parse is logged and the old value kept.
 -- Blocks forever.
+--
+-- @since 0.1.3.0
 watchConfig
   :: IOE :> es
   => Log :> es

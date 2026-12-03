@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/haskell-github-trust/effectful-config-file/compare/1.2.4...1.3.0) (2026-12-03)
+
+### Features
+
+* add file watcher with auto-reload ([1cb3e8c](https://github.com/haskell-github-trust/effectful-config-file/commit/1cb3e8ce7588c2837a189405c08bd37abe1ea4e6))
+
 ## [1.2.4](https://github.com/haskell-github-trust/effectful-config-file/compare/1.2.3...1.2.4) (2026-11-16)
 
 ### Bug Fixes
